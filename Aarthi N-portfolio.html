@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarthi N | Animated Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(270deg,#0f2027,#203a43,#2c5364);
+background-size:600% 600%;
+animation:bgMove 15s infinite;
+color:white;
+scroll-behavior:smooth;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* floating shapes */
+
+.circle{
+position:fixed;
+width:200px;
+height:200px;
+background:#00f7ff20;
+border-radius:50%;
+top:10%;
+left:10%;
+animation:float 6s infinite alternate;
+}
+
+.circle2{
+position:fixed;
+width:150px;
+height:150px;
+background:#00f7ff20;
+border-radius:50%;
+bottom:10%;
+right:10%;
+animation:float 7s infinite alternate;
+}
+
+@keyframes float{
+from{transform:translateY(0)}
+to{transform:translateY(40px)}
+}
+
+/* navbar */
+
+nav{
+position:fixed;
+width:100%;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00f7ff;
+}
+
+/* hero */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#00f7ff;
+}
+
+.hero p{
+margin-top:15px;
+font-size:22px;
+}
+
+.btn{
+margin-top:25px;
+padding:12px 30px;
+background:#00f7ff;
+border:none;
+border-radius:30px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* section */
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:40px;
+border-left:5px solid #00f7ff;
+padding-left:15px;
+}
+
+/* cards */
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:25px;
+border-radius:15px;
+margin-bottom:25px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #00f7ff;
+}
+
+/* skills */
+
+.skill{
+margin-bottom:20px;
+}
+
+.progress{
+background:#333;
+border-radius:20px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:12px;
+background:#00f7ff;
+width:0;
+transition:1.5s;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#00000040;
+}
+
+@media(max-width:768px){
+nav ul{
+display:none;
+}
+.hero h1{
+font-size:32px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle2"></div>
+
+<nav>
+<h2>AARTHI</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#internship">Internship</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1 data-aos="fade-up">Hi, I'm <span>Aarthi N</span></h1>
+<p id="typing" data-aos="fade-up"></p>
+<button class="btn">Download Resume</button>
+</div>
+
+<section id="about">
+<h2 class="section-title" data-aos="fade-right">About Me</h2>
+<div class="card" data-aos="fade-up">
+Passionate Computer Science Engineering student interested in
+software development, UI design and innovative solutions.
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title" data-aos="fade-right">Projects</h2>
+<div class="card" data-aos="zoom-in">Student Counseling Management System</div>
+<div class="card" data-aos="zoom-in">Step Sense for Blind People</div>
+<div class="card" data-aos="zoom-in">Department Store Billing System</div>
+</section>
+
+<section id="internship">
+<h2 class="section-title" data-aos="fade-right">Internship</h2>
+<div class="card" data-aos="fade-up">
+Web Development Internship (emglitz software solutions )
+</div>
+</section>
+
+<section id="certifications">
+<h2 class="section-title" data-aos="fade-right">Certifications</h2>
+<div class="card" data-aos="fade-up">
+CTECH’25 Paper Presentation<br>
+NOVA 2K24 Project Expo<br>
+TNWISE Hackathon<br>
+NPTEL – Introduction to IoT<br>
+AWS – Generative AI & DevOps
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title" data-aos="fade-right">Skills</h2>
+
+<div class="skill">
+<p>HTML</p>
+<div class="progress"><div class="progress-bar" data-width="90%"></div></div>
+</div>
+
+<div class="skill">
+<p>CSS</p>
+<div class="progress"><div class="progress-bar" data-width="85%"></div></div>
+</div>
+
+<div class="skill">
+<p>JavaScript</p>
+<div class="progress"><div class="progress-bar" data-width="75%"></div></div>
+</div>
+
+<div class="skill">
+<p>Python</p>
+<div class="progress"><div class="progress-bar" data-width="80%"></div></div>
+</div>
+
+</section>
+
+<section id="contact">
+<h2 class="section-title" data-aos="fade-right">Contact</h2>
+<div class="card" data-aos="fade-up">
+📞 +91 9080064889 <br>
+📧 aarthinachimuthu33@gmail.com
+</div>
+</section>
+
+<footer>
+© 2026 Aarthi N | Animated Portfolio
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+
+AOS.init();
+
+const text="Computer Science Engineering Student | Aspiring Software Developer";
+let i=0;
+
+function type(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(type,50);
+}
+}
+type();
+
+window.addEventListener("scroll",()=>{
+document.querySelectorAll(".progress-bar").forEach(bar=>{
+const rect=bar.getBoundingClientRect();
+if(rect.top < window.innerHeight){
+bar.style.width=bar.getAttribute("data-width");
+}
+});
+});
+
+</script>
+
+</body>
+</html>
